@@ -3,4 +3,6 @@ project(calendar)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(calendar main.cpp)
+add_executable(calendar main.cpp
+        headers/day.h
+        src/day.cpp)
